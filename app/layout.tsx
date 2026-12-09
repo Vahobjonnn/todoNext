@@ -21,10 +21,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="flex flex-col">
         <div className="flex gap-4 p-4 bg-gray-200 text-2xl text-black">
-          <Link href="/products">Products</Link>
-          <Link href="/users">Users</Link>
+          <Link href="/">Home</Link>
           <Link href="/todos">Todos</Link>
-          <Link href="/fetchingData">Fetching Data</Link>
         </div>
         <Providers>{children}</Providers>
       </body>
